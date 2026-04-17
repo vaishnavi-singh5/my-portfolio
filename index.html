@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+    background: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+header {
+    background: url('https://media.licdn.com/dms/image/v2/D5603AQFtOl_AT1TuHQ/profile-displayphoto-scale_200_200/B56ZoBzR2jIYAY-/0/1760966812303?e=1778112000&v=beta&t=8NBHErijrMQGJL_kXvy5MSudmT_wSWeN2jmaEC1h3_4') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header button {
+    background: #007BFF;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* About */
+#about {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#about img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Skills */
+#skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+#skills li {
+    display: inline-block;
+    margin: 10px;
+    background: #007BFF;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Projects */
+.project {
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ccc;
+    max-width: 400px;
+}
+
+/* Resume */
+#resume a {
+    background: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <h1>Vaishnavi Singh</h1>
+    <p>Professional Developer</p>
+    <button>Hire Me</button>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <img src="https://media.licdn.com/dms/image/v2/D5603AQFtOl_AT1TuHQ/profile-displayphoto-scale_200_200/B56ZoBzR2jIYAY-/0/1760966812303?e=1778112000&v=beta&t=8NBHErijrMQGJL_kXvy5MSudmT_wSWeN2jmaEC1h3_4" alt="Profile Photo">
+    <div>
+        <h2>About Me</h2>
+        <p>I am a passionate developer with experience in web development. I enjoy creating clean and modern websites.</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+    </ul>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio built using HTML & CSS.</p>
+    </div>
+
+    <div class="project">
+        <h3>Todo App</h3>
+        <p>A simple task manager using JavaScript.</p>
+    </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+    <h2>Resume</h2>
+    <a href="#">Download Resume</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: vusk08@email.com</p>
+    <p>Phone: 7895567890</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Vaishnavi Singh</p>
+</footer>
+
+</body>
+</html>
